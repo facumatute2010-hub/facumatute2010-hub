@@ -14,3 +14,14 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+# Presentacion 
+- Me llamo Facundo Matías Lescano
+- Tengo 15 años
+- Estudio en el IMPA, pasé a 4to 3ra avionica 
+- Elegí aviónica porque me gustaban los talleres y me llamaba la atención la programación
+- Despues de terminar la IMPA me gustaria ser ingeniero electronico 
+- Me gusta jugar a la play y al futbol
+- Mi película favorita es Avengers Endgame
+- Me gusta escuchar regguetón 
+- Sé hablar inglés y algunos números en alemán 
+###### ![alt text](image.png)
